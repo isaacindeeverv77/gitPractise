@@ -2,4 +2,6 @@ Demo for git bash
 Change #1
 Change #2
 
-	This is changed in feature1 branch
+	This is changed in feature1 branch and merged to main.
+Change#3: 
+	This is changed in ftr1 branch and merged to main.
